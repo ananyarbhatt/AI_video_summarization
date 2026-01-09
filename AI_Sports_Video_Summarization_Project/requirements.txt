@@ -1,0 +1,11 @@
+opencv-python
+numpy
+torch
+transformers
+ultralytics
+librosa
+moviepy
+pytesseract
+qdrant-client
+scikit-learn
+gradio
